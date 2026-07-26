@@ -1,16 +1,58 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Akshay Patil</h1>
 
-<!--
-**Akshay-Patil2004/Akshay-Patil2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Java Full Stack Developer | Data Analytics Enthusiast | Spring Boot | React | Python | SQL
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Passionate about building scalable web applications and solving real-world problems using data.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.E. Computer Engineering Graduate
+- 💻 Skilled in Java, Spring Boot, React.js, MySQL, Python, and SQL
+- 📊 Interested in Data Analytics, Power BI, and Python
+- 🌱 Currently learning Spring Boot, DSA, and Data Analytics
+- 🚀 Open to Software Developer, Java Full Stack, and Data Analyst opportunities
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:** Java, Python, JavaScript, SQL, C++
+
+**Frontend:** HTML, CSS, React.js, Bootstrap, Tailwind CSS
+
+**Backend:** Spring Boot, Node.js, Express.js
+
+**Database:** MySQL, MongoDB
+
+**Tools:** Git, GitHub, VS Code, Postman, Eclipse
+
+**Data Analytics:** SQL, Python, Excel, Power BI, Tableau
+
+---
+
+## 📌 Featured Projects
+
+- 📚 Book Store Management System (MERN)
+- 🎓 Student Admission Portal (Spring Boot)
+- 📊 Customer Churn Analysis (Python)
+- 📈 Sales Dashboard (SQL & Power BI)
+
+---
+
+## 📫 Connect With Me
+
+📧 **Email:** akshaypatil8075@gmail.com
+
+💼 **LinkedIn:** https://linkedin.com/in/YOUR-LINKEDIN
+
+🌐 **GitHub:** https://github.com/Akshay-Patil2004
+
+---
+
+⭐ *"Code. Learn. Build. Grow."*
