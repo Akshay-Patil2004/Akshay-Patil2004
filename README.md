@@ -1,58 +1,45 @@
-<h1 align="center">Hi 👋, I'm Akshay Patil</h1>
+# Hi 👋, I'm Akshay Patil
 
-<h3 align="center">
-Java Full Stack Developer | Data Analytics Enthusiast | Spring Boot | React | Python | SQL
-</h3>
+### Full Stack Developer | AI/ML Enthusiast | Data Science & Analytics
 
-<p align="center">
-Passionate about building scalable web applications and solving real-world problems using data.
-</p>
+Computer Engineering graduate focused on building scalable software solutions, developing intelligent applications, and leveraging data to solve real-world problems.
 
----
+## 🎯 Career Objective
 
-## 👨‍💻 About Me
+Aspiring technology professional passionate about Full Stack Development, Artificial Intelligence, Machine Learning, and Data Science. Focused on applying software engineering and analytical skills to build impactful applications, develop data-driven solutions, and continuously grow as a technology professional.
 
-- 🎓 B.E. Computer Engineering Graduate
-- 💻 Skilled in Java, Spring Boot, React.js, MySQL, Python, and SQL
-- 📊 Interested in Data Analytics, Power BI, and Python
-- 🌱 Currently learning Spring Boot, DSA, and Data Analytics
-- 🚀 Open to Software Developer, Java Full Stack, and Data Analyst opportunities
+## 🛠️ Technical Skills
 
----
+- **Languages:** Java, Python, JavaScript, SQL, C++
+- **Frontend:** HTML, CSS, React.js, Bootstrap, Tailwind CSS
+- **Backend:** Spring Boot, Node.js, Express.js, REST APIs
+- **Databases:** MySQL, MongoDB
+- **AI/ML & Data Science:** Python, NumPy, Pandas, Matplotlib, Scikit-learn
+- **Data Analytics:** SQL, Excel, Power BI, Tableau, DAX
+- **Tools:** Git, GitHub, VS Code, Postman, Jupyter Notebook
 
-## 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-**Languages:** Java, Python, JavaScript, SQL, C++
+- **Online Auction Platform** – Java, Spring Boot, React, MySQL
+- **Book Store Management System** – MERN Stack
+- **Student Admission Portal** – Spring Boot, MySQL
+- **Customer Churn Analysis** – Python, Power BI
+- **Sales Performance Dashboard** – SQL, Power BI
+- **Real-Time Chat Application** – Spring Boot, React, WebSocket
 
-**Frontend:** HTML, CSS, React.js, Bootstrap, Tailwind CSS
+## 🌱 Current Focus
 
-**Backend:** Spring Boot, Node.js, Express.js
+- Building scalable Full Stack applications.
+- Exploring AI/ML and predictive modeling.
+- Strengthening Data Science and Analytics skills.
+- Improving problem-solving and software engineering fundamentals.
 
-**Database:** MySQL, MongoDB
+## 🤝 Connect With Me
 
-**Tools:** Git, GitHub, VS Code, Postman, Eclipse
-
-**Data Analytics:** SQL, Python, Excel, Power BI, Tableau
-
----
-
-## 📌 Featured Projects
-
-- 📚 Book Store Management System (MERN)
-- 🎓 Student Admission Portal (Spring Boot)
-- 📊 Customer Churn Analysis (Python)
-- 📈 Sales Dashboard (SQL & Power BI)
+- **LinkedIn:** [Akshay Patil](https://linkedin.com/in/akshay-patil2004/)
+- **Email:** akshaypatil8075@gmail.com
+- **GitHub:** [Akshay-Patil2004](https://github.com/Akshay-Patil2004)
 
 ---
 
-## 📫 Connect With Me
-
-📧 **Email:** akshaypatil8075@gmail.com
-
-💼 **LinkedIn:** https://linkedin.com/in/YOUR-LINKEDIN
-
-🌐 **GitHub:** https://github.com/Akshay-Patil2004
-
----
-
-⭐ *"Code. Learn. Build. Grow."*
+*Driven by technology. Focused on innovation. Committed to continuous growth.*
